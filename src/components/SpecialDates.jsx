@@ -501,14 +501,14 @@ export default function SpecialDates() {
               }}
               onClick={(event) => event.stopPropagation()}
             >
-              <button
+              {/* <button
                 type="button"
                 className="journal-close"
                 onClick={() => setSelectedDate(null)}
                 aria-label="Close memory"
               >
                 <X size={21} />
-              </button>
+              </button> */}
 
               <div className="journal-page-top">
                 <span>OUR LITTLE COLLECTION</span>
