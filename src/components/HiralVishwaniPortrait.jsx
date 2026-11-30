@@ -381,7 +381,7 @@ export default function HiralVishwaniPortrait({ onContinue }) {
           />
         </div>
 
-        <p className="hv-footer">LOVE · SMILE · CARE · FOREVER</p>
+        <p className="hv-footer">Well, two individual portraits were never going to be enough. We needed one together too! 😂</p>
         <button className="hv-continue" onClick={onContinue}>
           There's more <span>→</span>
         </button>
