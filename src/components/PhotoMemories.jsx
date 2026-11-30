@@ -2,6 +2,7 @@
 import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Heart, ArrowRight, X, Sparkles } from "lucide-react";
+import HiralVishwaniPortrait from "./HiralVishwaniPortrait";
 
 const photos = [
   {
@@ -150,6 +151,8 @@ export default function PhotoMemories({ onContinue }) {
             ))}
           </div>
         </div>
+
+        <HiralVishwaniPortrait />
 
         <div className="memories-bottom">
           <span className="memories-hint">

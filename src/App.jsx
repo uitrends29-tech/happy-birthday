@@ -6,10 +6,12 @@ import LetterScreen from "./components/LetterScreen";
 import VoiceMessage from "./components/VoiceMessage";
 import PhotoMemories from "./components/PhotoMemories";
 import SpecialDates from "./components/SpecialDates";
+import HiralVishwaniPortrait from "./components/HiralVishwaniPortrait";
+
 
 function App() {
  const [screen, setScreen] = useState(() =>
-  new Date() >= new Date(2026, 10, 30)
+  new Date() >= new Date(2026, 10, 09)
     ? "birthday"
     : "countdown"
 );
@@ -33,7 +35,7 @@ function App() {
       )}
 
       {screen === "memories" && (
-        <PhotoMemories onContinue={() => setScreen("dates")} />
+        <HiralVishwaniPortrait onContinue={() => setScreen("dates")} />
       )}
 
       {screen === "dates" && (

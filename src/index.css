@@ -2963,3 +2963,27 @@ input {
     font-size: 8px;
   }
 }
+
+.hv-continue {
+  margin-top: 38px;
+  padding: 13px 26px;
+  border: 1px solid rgba(216, 166, 143, 0.5);
+  border-radius: 50px;
+  background: rgba(216, 166, 143, 0.12);
+  color: #f7f0e8;
+  font: 500 14px Arial, sans-serif;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.hv-continue:hover {
+  background: #d8a68f;
+  color: #08090d;
+  transform: translateY(-3px);
+}
+
+.hv-continue span {
+  margin-left: 8px;
+  font-size: 18px;
+}

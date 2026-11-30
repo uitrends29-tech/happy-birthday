@@ -193,7 +193,8 @@ const specialDates = [
     day: "09",
     weekday: "WEDNESDAY",
     title: "A New Reason to Visit 🤗",
-    description: "Found yet another reason to visit you — this time, in the name of Shivu Ma'am's app! And of course, those two hugs? I wish I could pause time and hold on to that feeling a little longer. ❤️",
+    description: "Found yet another reason to visit you — this time, in the name of Shivu Ma'am's app! You even removed my nail paint yourself, so carefully. That was the first time we held each other's hands, and I still remember how sweet that little moment felt. And of course, those two hugs? I wish I could pause time and hold on to that feeling a little longer. ❤️",
+    // description: "Found yet another reason to visit you — this time, in the name of Shivu Ma'am's app! And of course, those two hugs? I wish I could pause time and hold on to that feeling a little longer. ❤️",
     icon: "🤗",
   },
   {
@@ -211,7 +212,7 @@ const specialDates = [
     day: "01",
     weekday: "THURSDAY",
     title: "A Little Time, Just Us 🥗",
-    description: "Sharing some cake, but what made this day different was getting to spend a little more time alone with you. No rush, no distractions, just some moments together that I wish could have lasted a little longer. ❤️",
+    description: "I brought you cake, and what made this day even more special was the fruit salad you specially made for me with your own hands. ❤️ Getting to spend a little more time alone with you, with no rush and no distractions, made it all the more precious. Some moments I just wish could have lasted a little longer.",
     icon: "💙",
   },
   {
