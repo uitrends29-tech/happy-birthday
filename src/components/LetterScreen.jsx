@@ -79,7 +79,7 @@ Maybe I've never said it directly, but I guess my ‘I love you’ is silent too
         become special to me.
         <br /><br />
         That <em>"Andh Bhakt"</em> you call me, the way my heart melts
-        a little whenever you say <em>"Dika"</em>, <em>"Diku"</em>,<em>"Dikra"</em>,<em>"Baby"</em>
+        a little whenever you say <em>"Dika"</em>, <em>"Diku"</em>,<em>"Dikra"</em>,<em>"Baby"</em>,<em>"Shaani"</em>,
         or simply <em>"Vishwani..."</em>
       </>
     ),

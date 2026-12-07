@@ -64,9 +64,9 @@ function VoiceMessage({ onContinue }) {
 
         <p className="voice-description">
           Some feelings are better heard than read.
-          <br />
+          {/* <br />
           So, here's a little message in my own voice,
-          just for you.
+          just for you. */}
         </p>
 
         <motion.div
@@ -82,7 +82,7 @@ function VoiceMessage({ onContinue }) {
 
             <div className="voice-card-label">
               <span>A PERSONAL MESSAGE</span>
-              <strong>Just for you, Hiral Sir</strong>
+              <strong>Just for you,</strong>
             </div>
 
             <Heart size={19} className="voice-heart" />

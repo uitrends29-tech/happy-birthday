@@ -11,7 +11,7 @@ import HiralVishwaniPortrait from "./components/HiralVishwaniPortrait";
 
 function App() {
  const [screen, setScreen] = useState(() =>
-  new Date() >= new Date(2026, 11, 09)
+  new Date() >= new Date(2026, 11, 9)
     ? "birthday"
     : "countdown"
 );
